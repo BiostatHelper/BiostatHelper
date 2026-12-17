@@ -15,6 +15,8 @@ On Reddit I answer questions as **u/joserco**.
 ### 🎁 Free
 
 - **[Which Statistical Test? 1-page chooser + APA result sentences (free PDF)](https://shopifea.gumroad.com/l/free-which-statistical-test?utm_source=github)**
+- **[Thesis Statistics Reporting Kit](https://shopifea.gumroad.com/l/thesis-statistics-reporting-kit?utm_source=github)**: APA results templates for 12 tests (PDF + Word)
+- **[R Scripts + SPSS Syntax for 12 Tests](https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github)**: run the test, get the APA sentence
 - **[Free R examples with APA sentences](https://github.com/BiostatHelper/free-stats-r-examples)** (copy, paste, run)
 
 ### 📚 Study guides for high-school students
@@ -25,13 +27,9 @@ On Reddit I answer questions as **u/joserco**.
 | IB Math AA + AI SL, Topic 4 | [IB Statistics & Probability Guide](https://shopifea.gumroad.com/l/ib-math-statistics-study-guide?utm_source=github) |
 | IGCSE & A-Level Maths | [IGCSE & A-Level Statistics Guide](https://shopifea.gumroad.com/l/igcse-a-level-statistics-study-guide?utm_source=github) |
 
-### 🎓 For thesis and research students
+### 🎓 Publishing your research
 
-- [Thesis Statistics Reporting Kit](https://shopifea.gumroad.com/l/thesis-statistics-reporting-kit?utm_source=github): APA results templates for 12 tests (PDF + Word)
-- [R Scripts + SPSS Syntax for 12 Tests](https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github): run the test, get the APA sentence
-- [Thesis Statistics Bundle](https://shopifea.gumroad.com/l/thesis-statistics-bundle?utm_source=github): the two above together
 - [Q1 Journal Publishing Kit](https://shopifea.gumroad.com/l/q1-journal-publishing-kit?utm_source=github): WoS & Scopus guide, reviewer response templates
-- [Researcher Mega Pack](https://shopifea.gumroad.com/l/researcher-mega-pack?utm_source=github): everything for researchers in one pack
 
 👉 **All products: [shopifea.gumroad.com](https://shopifea.gumroad.com/?utm_source=github)**
 
