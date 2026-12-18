@@ -7,10 +7,11 @@ On Reddit I answer stats questions as **[u/joserco](https://www.reddit.com/user/
 
 ---
 
-### 📌 Start here: choose → run → report
+### 📌 Start here: plan → choose → run → report
 
 | Step | Free resource |
 |---|---|
+| 0. **Plan** your sample size | 🧮 [Free sample size calculator](https://biostathelper.github.io/sample-size-calculator/): diagnostic accuracy, kappa, ICC, prevalence + a ready-to-paste ethics paragraph |
 | 1. **Choose** the right test | 🧭 [Which statistical test should I use?](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/which-test.md) |
 | 2. **Run** it in R | 💻 [7 free R scripts that also write the APA sentence](https://github.com/BiostatHelper/free-stats-r-examples) |
 | 3. **Report** it | ✍️ [APA results templates for 16 tests](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/apa-results-templates.md) · 📏 [Effect size cheat sheet](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/effect-sizes.md) |
