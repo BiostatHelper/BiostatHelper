@@ -3,6 +3,8 @@
 I teach biostatistics at a university, and I help students who are stuck with statistics.
 On Reddit I answer stats questions as **[u/joserco](https://www.reddit.com/user/joserco/)**.
 
+🌐 **My website: [biostathelper.github.io](https://biostathelper.github.io/)** (all my tools, free downloads and study guides in one place)
+
 **I can help with:** choosing the right test · t-test, ANOVA, chi-square, correlation, regression, non-parametric tests · R and SPSS · writing results in APA style · high-school statistics (AP, IB, IGCSE / A-Level)
 
 ---
@@ -45,7 +47,7 @@ On Reddit I answer stats questions as **[u/joserco](https://www.reddit.com/user/
 
 - [Q1 Journal Publishing Kit](https://shopifea.gumroad.com/l/q1-journal-publishing-kit?utm_source=github): WoS & Scopus guide, reviewer response templates, 40 AI prompts
 
-👉 **Everything in one place: [shopifea.gumroad.com](https://shopifea.gumroad.com/?utm_source=github)**
+👉 **Everything in one place: [biostathelper.github.io](https://biostathelper.github.io/)**
 
 ⭐ Found something useful? Star the repo, it helps other students find it.
 
