@@ -13,10 +13,10 @@ On Reddit I answer stats questions as **[u/joserco](https://www.reddit.com/user/
 
 | Step | Free resource |
 |---|---|
-| 0. **Plan** your sample size | 🧮 [Free sample size calculator](https://biostathelper.github.io/sample-size-calculator/): diagnostic accuracy, kappa, ICC, prevalence + a ready-to-paste ethics paragraph |
-| 1. **Choose** the right test | 🧭 [Which statistical test should I use?](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/which-test.md) |
-| 2. **Run** it in R | 💻 [7 free R scripts that also write the APA sentence](https://github.com/BiostatHelper/free-stats-r-examples) |
-| 3. **Report** it | ✍️ [APA results templates for 16 tests](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/apa-results-templates.md) · 📏 [Effect size cheat sheet](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/effect-sizes.md) |
+| 1. **Plan** your sample size | 🧮 [Free sample size calculator](https://biostathelper.github.io/sample-size-calculator/): diagnostic accuracy, kappa, ICC, prevalence + a ready-to-paste ethics paragraph |
+| 2. **Choose** the right test | 🧭 [Which statistical test should I use?](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/which-test.md) |
+| 3. **Run** it in R | 💻 [7 free R scripts that also write the APA sentence](https://github.com/BiostatHelper/free-stats-r-examples) |
+| 4. **Report** it | ✍️ [APA results templates for 16 tests](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/apa-results-templates.md) · 📏 [Effect size cheat sheet](https://github.com/BiostatHelper/statistics-cheat-sheets/blob/main/effect-sizes.md) |
 
 ### 💡 Quick answers to questions I get every week
 
